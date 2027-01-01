@@ -1,0 +1,57 @@
+# Dependencies
+node_modules
+
+# Build
+dist
+dist-ssr
+build
+*.local
+
+# Vite
+.vite
+
+# Environment (keep .env.example committed if you use one)
+.env
+.env.local
+.env.*.local
+
+# Local dev proxy (copy vite.proxy.local.json.example)
+vite.proxy.local.json
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Tests & coverage
+coverage
+.nyc_output
+
+# TypeScript
+*.tsbuildinfo
+
+# ESLint
+.eslintcache
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Debug
+*.pem
+
+# Optional tooling
+.turbo
+.vercel
